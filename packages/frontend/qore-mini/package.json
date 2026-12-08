@@ -1,0 +1,21 @@
+{
+  "name": "@xmcore/qore-mini",
+  "version": "0.3.4",
+  "type": "module",
+  "description": "Qore 鸿蒙 ArkUI / 小程序增量指令桥接渲染器（零 DOM 依赖）",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@xmcore/qore-core": "workspace:*",
+    "@xmcore/qore-signals": "workspace:*"
+  },
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  },
+  "devDependencies": {
+    "typescript": "5.8.2"
+  },
+  "license": "MIT"
+}

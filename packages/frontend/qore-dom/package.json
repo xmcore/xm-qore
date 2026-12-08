@@ -1,0 +1,20 @@
+{
+  "name": "@xmcore/qore-dom",
+  "version": "0.3.4",
+  "type": "module",
+  "description": "Qore Web / WebView DOM 细粒度渲染器（零虚拟 DOM · 模板克隆 · 内核级 KeepAlive）",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@xmcore/qore-signals": "workspace:*"
+  },
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  },
+  "devDependencies": {
+    "typescript": "5.8.2"
+  },
+  "license": "MIT"
+}

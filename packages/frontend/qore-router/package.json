@@ -1,0 +1,21 @@
+{
+  "name": "@xmcore/qore-router",
+  "version": "0.3.4",
+  "type": "module",
+  "description": "Qore 纯自研细粒度声明式路由引擎（零 @solidjs/router 依赖）",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@xmcore/qore-dom": "workspace:*",
+    "@xmcore/qore-signals": "workspace:*"
+  },
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  },
+  "devDependencies": {
+    "typescript": "5.8.2"
+  },
+  "license": "MIT"
+}

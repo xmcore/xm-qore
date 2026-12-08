@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="qoreRibbonGrad" x1="12%" y1="10%" x2="88%" y2="88%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="32%" stop-color="#8b5cf6" />
+      <stop offset="68%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="qorePulseGrad" x1="25%" y1="35%" x2="92%" y2="92%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <g transform="scale(10.24)">
+    <path
+      d="M 73 28 C 60 13, 35 13, 22 28 C 10 42, 12 67, 28 79 C 43 90, 66 88, 79 74 C 87 65, 90 52, 87 40"
+      fill="none"
+      stroke="url(#qoreRibbonGrad)"
+      stroke-width="10.5"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 38 45 C 45 34, 58 37, 57 50 C 56 61, 69 68, 86 85"
+      fill="none"
+      stroke="url(#qorePulseGrad)"
+      stroke-width="10.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>

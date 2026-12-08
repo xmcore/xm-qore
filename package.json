@@ -1,0 +1,13 @@
+{
+  "name": "xm-qore-monorepo",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xmcore/xm-qore.git"
+  },
+  "scripts": {
+    "test": "pnpm --filter @xmcore/qore-spec test"
+  }
+}

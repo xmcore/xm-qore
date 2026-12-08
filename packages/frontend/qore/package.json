@@ -1,0 +1,25 @@
+{
+  "name": "@xmcore/qore",
+  "version": "0.3.6",
+  "type": "module",
+  "description": "Qore · 100% 纯自研 AI 原生全端细粒度响应式引擎（零 solid-js 依赖）",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./web": "./src/web.ts",
+    "./jsx-runtime": "./src/jsx-runtime.ts",
+    "./jsx-dev-runtime": "./src/jsx-runtime.ts"
+  },
+  "dependencies": {
+    "@xmcore/qore-core": "workspace:*",
+    "@xmcore/qore-dom": "workspace:*",
+    "@xmcore/qore-signals": "workspace:*"
+  },
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  },
+  "devDependencies": {
+    "typescript": "5.8.2"
+  },
+  "license": "MIT"
+}

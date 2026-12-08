@@ -1,0 +1,20 @@
+{
+  "name": "@xmcore/qore-core",
+  "version": "0.3.4",
+  "type": "module",
+  "description": "Qore Universal Renderer 通用渲染器抽象内核（驱动 DOM / Canvas / 鸿蒙 / 小程序多端后端）",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@xmcore/qore-signals": "workspace:*"
+  },
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  },
+  "devDependencies": {
+    "typescript": "5.8.2"
+  },
+  "license": "MIT"
+}

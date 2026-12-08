@@ -1,0 +1,25 @@
+# @xmcore/qore
+
+> 100% pure self-developed AI-native fine-grained reactive UI engine (zero solid-js dependency).
+
+## Packages
+- `@xmcore/qore`: Unified entry re-exporting signals, DOM control flow, and `KeepAlive`.
+- `@xmcore/qore-signals`: Pure push-pull signal graph, thin store, safe `Owner`, two-phase `createEffect(compute, apply)`, and AI causal introspection (`enableCausalTrace`, `exportCausalReportJson`).
+- `@xmcore/qore-dom`: Zero-VDOM DOM renderer (`render`, `template`, `insert`, `Show`, `For`, `Switch`, `Match`, `Portal`, `Loading`, `Errored`).
+- `@xmcore/qore-core`: Universal renderer abstraction (`createRenderer`) and `KeepAlive` (`FROZEN` owner scheduling).
+- `@xmcore/qore-router`: Lightweight reactive router (`Router`, `Route`, `A`, `useNavigate`, `useParams`, `useLocation`).
+- `@xmcore/qore-canvas`: 2D Canvas universal renderer stage (`createCanvasStage`).
+- `@xmcore/qore-mini`: Incremental VNode patch bridge for mini-programs / ArkUI (`createMiniBridgeHost`).
+- `@xmcore/qore-vite`: Vite plugin & TS AST JSX compiler (`qorePlugin`, `compileQoreJsx`), zero Babel dependency.
+
+## Key AI Rules
+1. Never destructure `props`; always read `props.xxx`.
+2. Prefer two-phase `createEffect(compute, apply)` to prevent infinite flush loops.
+3. In `<For each={arr()} keyed={false}>{(item, index) => ...}</For>`, `item()` is an accessor and `index` is a raw number (never call `index()`).
+4. In `onSettled(fn)`, return the cleanup function directly instead of calling `onCleanup()`.
+5. Never write to reactive signals directly inside component render scope (`[REACTIVE_WRITE_IN_OWNED_SCOPE]`).
+
+## Docs
+- `CHEATSHEET.md`: Core syntax and patterns.
+- `DIAGNOSTICS.md`: Compile-time and runtime diagnostic codes.
+- `SKILL.md`: Agent skill instructions.

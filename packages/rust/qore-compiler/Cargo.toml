@@ -1,0 +1,13 @@
+[package]
+name = "qore-compiler"
+version = "0.1.0"
+edition = "2021"
+description = "Qore Rust AOT 编译器与 AI-First 静态防呆分析器（零外部依赖）"
+
+[lib]
+name = "qore_compiler"
+path = "src/lib.rs"
+
+[[bin]]
+name = "qore-compiler"
+path = "src/main.rs"
